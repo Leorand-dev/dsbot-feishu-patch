@@ -1,0 +1,15 @@
+# Never commit upstream code that tests/setup.sh copies out of your own install.
+tests/dryrun/platforms/
+tests/dryrun/format.js
+tests/markdown-code.js
+*.mjs.bak
+*.bak
+
+# Patch-run artefacts
+__pycache__/
+*.pyc
+
+# Local redaction denylist (see check-redaction.py)
+redact-deny.txt
+
+.DS_Store
